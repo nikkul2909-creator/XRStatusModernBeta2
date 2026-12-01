@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+ <key>title</key><string>XRStatusModern</string>
+ <key>items</key><array>
+  <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Experimental beta</string></dict>
+  <dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>Enable tweak</string><key>defaults</key><string>com.xrstatusmodern.beta</string><key>key</key><string>Enabled</string></dict>
+  <dict><key>cell</key><string>PSSliderCell</string><key>label</key><string>Left group shift</string><key>defaults</key><string>com.xrstatusmodern.beta</string><key>key</key><string>LeftShift</string><key>min</key><real>-35</real><key>max</key><real>35</real></dict>
+  <dict><key>cell</key><string>PSSliderCell</string><key>label</key><string>Right group shift</string><key>defaults</key><string>com.xrstatusmodern.beta</string><key>key</key><string>RightShift</string><key>min</key><real>-35</real><key>max</key><real>35</real></dict>
+ </array>
+</dict></plist>

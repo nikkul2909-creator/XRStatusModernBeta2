@@ -1,0 +1,7 @@
+{
+ CFBundleIdentifier = "com.xrstatusmodern.beta.preferences";
+ CFBundleName = "XRStatusModern";
+ CFBundlePackageType = BNDL;
+ CFBundleVersion = "0.1.0";
+ PrincipalClass = "XRSMRootListController";
+}
