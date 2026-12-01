@@ -1,0 +1,9 @@
+Package: com.xrstatusmodern.beta
+Name: XRStatusModern Beta
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Experimental status bar group positioning tweak for iPhone XR (test build).
+Maintainer: XRStatusModern
+Author: XRStatusModern
+Section: Tweaks
+Depends: mobilesubstrate
